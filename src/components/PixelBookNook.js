@@ -37,17 +37,10 @@ function PixelBookNook({ routes, selectedPath, onSelectRoute, wipMode }) {
         </div>
 
         <div className="library-card" aria-label="Reading note">
-          <p className="card-label">Thursay 21st May, 2026</p>
-          <p className="card-title">Air New Zealands Tech Week Showcase and Panel</p>
+          <p className="card-label">Monday 31st August, 2026</p>
+          <p className="card-title">Planned Out of Office</p>
           <p>
-            In my first stint in AirNZ's Women in Digital Network, my coworker Manasija
-            and I are hosting a Techweek event in our Auckland City office.&nbsp;
-            <a
-              href="https://events.humanitix.com/tech-week-airnz-digital-showcase-and-panel"
-              target="_blank"
-              rel="noopener noreferrer">
-                  Read more here
-            </a>
+            I'll be stopping through 7 countries over 5.5 weeks. I'll be doing lots of reading... but no development, event attending or organising during this time.
           </p>
         </div>
       </section>
