@@ -34,5 +34,23 @@
     "title" : "Romantic obsession takes over when you lack meaning/purpose",
     "link" : "https://www.youtube.com/watch?v=e2uHUlpGBUA",
     "text" : "Great medium-length watch. This made me question by passions for hobbies that I do everyday, which is a healthy thing to assess. A good mindful reminder and watch for all ages."
+  },
+  {
+    "id" : "stop-confusing-api-gateway-load-balancer-and-reverse-proxy",
+    "title" : "Stop Confusing API Gateway, Load Balancer And Reverse Proxy",
+    "link" : "https://youtu.be/DVR0zvDYJgY?si=s39t2Zz6BuTMnBtf",
+    "text" : "There are many concepts that I failed to hear of in university, but pop up constantly in the workplace. This video is a great introduction to 3 of those concepts, and how they differ from each other. It's a great watch for anyone who is new to the fields."
+  },
+  {
+    "id" : "a-senior-developer-told-me-something-about-ai-that-nobody-wants-to-hear",
+    "title" : "A Senior Developer Told Me Something About AI That Nobody Wants to Hear",
+    "link" : "https://medium.com/@noahblogwriter2025/a-senior-developer-told-me-something-about-ai-that-nobody-wants-to-hear-2ea69f0bc9fe",
+    "text" : "Noahs quote had me sharing it to any and every groupchat I could: “The problem with everyone using AI for code now is that nobody’s making mistakes anymore. And if you’re not making mistakes, you’re not learning anything.” As a graduate engineer in a fast-paced workplace, my relationship with AI-assisted coding has been a cautiously navigated one. Articles like this are very grounding to me."  
+  },
+  {
+    "id" : "nobody-wants-to-learn-ai",
+    "title" : "Nobody Wants to Learn AI",
+    "link" : "https://medium.com/@iamalvisng/nobody-wants-to-learn-ai-a7c984d6d0da",
+    "text" : "It's an eye-catching title. Keeping in mind that I minored in AI and have an evident passion for it, I can understand the sentiment. With layoffs galore on a global scale, those who aren't infinitely curious and applying AI in their work can feel endangered (although those who do fully embrace aren't all safe either). It's been bewildering entering the workforce and seeing the mass hours outside of work that people are investing into upskilling. Type F's are of course just exploring, and other curious minds will be too... but it is frightening that there will be some doing it for survival. The comment section of this read was very insightful."
   }
 ]
