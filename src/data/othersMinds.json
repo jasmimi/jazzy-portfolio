@@ -52,5 +52,29 @@
     "title" : "Nobody Wants to Learn AI",
     "link" : "https://medium.com/@iamalvisng/nobody-wants-to-learn-ai-a7c984d6d0da",
     "text" : "It's an eye-catching title. Keeping in mind that I minored in AI and have an evident passion for it, I can understand the sentiment. With layoffs galore on a global scale, those who aren't infinitely curious and applying AI in their work can feel endangered (although those who do fully embrace aren't all safe either). It's been bewildering entering the workforce and seeing the mass hours outside of work that people are investing into upskilling. Type F's are of course just exploring, and other curious minds will be too... but it is frightening that there will be some doing it for survival. The comment section of this read was very insightful."
+  },
+  {
+    "id" : "how-rag-actually-works-embeddings-vector-databases-indexing-retrieval-explained-simply",
+    "title" : "How RAG Actually Works: Embeddings, Vector Databases, Indexing & Retrieval Explained Simply",
+    "link" : "https://medium.com/@robi.tomar72/how-rag-actually-works-embeddings-vector-databases-indexing-retrieval-explained-simply-3d1ca45fe1bf ",
+    "text" : "A great refresher and breakdown of RAG systems. Robi's words 'And today, we go deep — but in the simplest possible way.' are a great representation of the article."
+  },
+  {
+    "id" : "large-language-models-often-know-when-they-are-being-evaluated",
+    "title" : "Large Language Models Often Know When They Are Being Evaluated",
+    "link" : "https://arxiv.org/pdf/2505.23836",
+    "text" : "I was unfamiliar of this concept, until my AI-excited flatmate brought it up with me. Skeptical of this, I googled it and found this paper. Evaluation awareness is a fascinating concept. Excited to see how this develops, if at all."
+  },
+  {
+    "id" : "golden-datasets-the-foundation-of-reliable-ai-evaluation",
+    "title" : "Golden Datasets: The Foundation of Reliable AI Evaluation",
+    "link" : "https://medium.com/@federicomoreno613/golden-datasets-the-foundation-of-reliable-ai-evaluation-486ce97ce89d",
+    "text" : "Awesome read on the importance of golden datasets. They're pretty easy to learn about on the job, but it was nice to read a well-written article that explains the importance of them in a clear and concise manner."
+  },
+  {
+    "id" : "understanding-is-the-new-bottleneck",
+    "title" : "Understanding is the new bottleneck — Geoffrey Litt, Notion",
+    "link" : "https://youtu.be/WkBPX-oDMnA?si=SgvTfjerglG2eyWM",
+    "text" : "I LOVEDDD THIS TALK. Geoffrey Litt is a super engaging and entertaining presenter. His techniques inspired me to make a skill with the same processes... then I continued watching to find he would share this very skill. Keen as to give it a try as it seems so valuable. I love responsible AI teachers like himself spreading their knowledge. Also scored some brownie points for discussing cognitive debt - a term that I think of everyday."
   }
 ]
