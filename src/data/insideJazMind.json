@@ -1,5 +1,13 @@
 [
   {
+    "id": "open-polytechnic-maori-course",
+    "title": "Open Polytechnic Māori Course",
+    "date": "02/12/2026",
+    "text": "Learning Te Reo Māori has been a goal of mine for awhile, although I never took it in school. I attempted beginning to learn in 2025, through the app Drops. It was great and free, but its bugs made the process aggravating and counterproductive. I discovered Open Polytechnics free online papers 'Te Pokaitahi Reo', and I really look forward to beginning my first Level 1 paper 'REO111 Whakawhitiwhiti Korero Mama Tetahi Ki Tetahi' later in December.",
+    "imagePath": "assets/images/maori-design-by-victorverhart.jpg",
+    "imageAlt": "Victor Verhart \"Māori Design\""
+  },
+  {
     "id": "chat-gpt-pro-license",
     "title": "ChatGPT Pro License",
     "date": "09/05/2026",

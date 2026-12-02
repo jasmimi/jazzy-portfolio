@@ -1,12 +1,6 @@
 # Jazzys First Portfolio
 It's about time that I invest in one of these, and what better place to FREELY host than on here? :D
 
-TO-DO:
-- [] write spottings captions
-- [x] json to line break formatting
-- [x] macrons where needed
-- [x] svgs
-
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).

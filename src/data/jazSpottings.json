@@ -54,5 +54,21 @@
     "text": "This was awesome. My coworker Manasija and I are both members of the Women in Digital (WiD) Network at Air NZ. A TechWeek event was our assigned task to organise, and planning kicked off a few months in advance. We had 3 groups partake in the showcase - Digital Visual Management, Rotable Optimisation, and AI Chat Studio. I got to personally facilitate a panel discussion with other Air NZers - Michelle, Saulo, and Chilayne. We discussed their unconventional pathways into tech, and their thoughts and experiences with various topics. The most difficult part of this for me was stopping the conversation, what a great problem to have! We had 92 external sign-ups, 82 internals confirmed, and 37 internals tentative. It was a huge turn out and lovely to see people tuned in as groups online. An awesome engineer based in Christchurch even travelled to Auckland for the day. A great student who attended my Summer of Tech Chat attended this! I'm incredibly grateful and proud to be part of a great network, company, and day. Until the next!",
     "imagePath": "assets/images/wid-techweek.png",
     "imageAlt": "Some of the Women in Digital Network 2026"
+  },
+  {
+    "id": "aut-beyond-networking-ii",
+    "title": "AUT Beyond Networking II",
+    "date": "11/08/2026",
+    "text": "As a recent AUT graduate and active alumni, I was lucky to attend another speed networking event hosted by AUT. I brought my friend from a Public Relations agency, and my AUT-alumni Air New Zealanders. This time we had pizza! I love these events for meeting new people, talking about yourself, and hearing about their experiences. The wide variation in degree disciplines, careers, and upbringings is awesome. I really appreciated when two students were rotated to my seats, and had better conversations with each other than with me.",
+    "imagePath": "assets/images/aut-beyond-networking-selfie.JPG",
+    "imageAlt": "My selfie with my nametag at the AUT Beyond Networking II event"
+  },
+  {
+    "id": "aotearoa-ai-awards",
+    "title": "Aotearoa AI Awards",
+    "date": "18/11/2026",
+    "text": "My awesome friend Lee Timutimu invited myself and others to the 2nd Aotearoa AI Awards, hosted at my lovely old university AUT. Lee's project Tuhi AI was nominated for 'Te Ao Māori & Pasifika AI' and 'Best Implementation of AI in Aotearoa'. He, of course, went home with a win. The diverse creative solutions we heard from were inspiring and very empowering. Excited to watch how these New Zealanders continue to evolve.",
+    "imagePath": "assets/images/aotearoa-ai-awards.JPG",
+    "imageAlt": "Friends at the Aotearoa AI Awards 2026"
   }
 ]

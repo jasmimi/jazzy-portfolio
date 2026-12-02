@@ -37,10 +37,10 @@ function PixelBookNook({ routes, selectedPath, onSelectRoute, wipMode }) {
         </div>
 
         <div className="library-card" aria-label="Reading note">
-          <p className="card-label">Monday 31st August, 2026</p>
-          <p className="card-title">Planned Out of Office</p>
+          <p className="card-label">Wednesday 2nd December, 2026</p>
+          <p className="card-title">Christmas is apporaching</p>
           <p>
-            I'll be stopping through 7 countries over 5.5 weeks. I'll be doing lots of reading... but no development, event attending or organising during this time.
+          The holidays are nearing, the sun shines (sometimes... this is Auckland still), people feel less tense, and I'm reflecting on the past year. Wishing everyone a safe and happy break.
           </p>
         </div>
       </section>
